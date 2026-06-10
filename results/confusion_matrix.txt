@@ -1,0 +1,8 @@
+Confusion matrix (rows = true, cols = predicted)
+
+                                Colon_Adeno  Colon_Benign  Lung_Adeno  Lung_Benign  Lung_SCC
+Colon_Adenocarcinoma                  499             1           0            0          0
+Colon_Benign_Tissue                     1           499           0            0          0
+Lung_Adenocarcinoma                     0             0         491            0          9
+Lung_Benign_Tissue                      0             0           0          500          0
+Lung_Squamous_Cell_Carcinoma            0             0          14            0        486

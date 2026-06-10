@@ -1,0 +1,19 @@
+{
+  "model": "Hybrid dual-CNN (3x3 + 5x5) with PCA feature reduction",
+  "accuracy": 0.99,
+  "per_class": {
+    "Colon_Adenocarcinoma":          {"precision": 1.00, "recall": 1.00, "f1": 1.00, "support": 500},
+    "Colon_Benign_Tissue":           {"precision": 1.00, "recall": 1.00, "f1": 1.00, "support": 500},
+    "Lung_Adenocarcinoma":           {"precision": 0.98, "recall": 0.98, "f1": 0.98, "support": 500},
+    "Lung_Benign_Tissue":            {"precision": 1.00, "recall": 1.00, "f1": 1.00, "support": 500},
+    "Lung_Squamous_Cell_Carcinoma":  {"precision": 0.98, "recall": 0.97, "f1": 0.98, "support": 500}
+  },
+  "macro_avg": {"precision": 0.99, "recall": 0.99, "f1": 0.99},
+  "weighted_avg": {"precision": 0.99, "recall": 0.99, "f1": 0.99},
+  "dataset": {
+    "total_images": 20000,
+    "test_images": 2500,
+    "classes": 5,
+    "image_size": [224, 224, 3]
+  }
+}

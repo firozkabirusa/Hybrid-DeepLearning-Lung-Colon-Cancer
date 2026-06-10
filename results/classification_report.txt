@@ -1,0 +1,14 @@
+Model: Hybrid dual-CNN (3x3 + 5x5 branches) with PCA feature reduction
+Overall accuracy: 0.9900
+
+                              precision    recall  f1-score   support
+
+         Colon_Adenocarcinoma     1.0000    1.0000    1.0000       500
+          Colon_Benign_Tissue     1.0000    1.0000    1.0000       500
+          Lung_Adenocarcinoma     0.9800    0.9800    0.9800       500
+           Lung_Benign_Tissue     1.0000    1.0000    1.0000       500
+ Lung_Squamous_Cell_Carcinoma     0.9800    0.9700    0.9800       500
+
+                     accuracy                         0.9900      2500
+                    macro avg     0.9900    0.9900    0.9900      2500
+                 weighted avg     0.9900    0.9900    0.9900      2500
